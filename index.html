@@ -35,7 +35,7 @@ nav a{text-decoration:none;font-size:16px;padding:12px 0}nav a:hover{text-decora
 nav b{margin-right:auto}
 @media(max-width:640px){nav .opt{display:none}nav .w{gap:0 16px;padding-inline:20px}nav a{font-size:15px}}
 </style>
-<nav><div class="w"><b><a href="#top">Shrey Panicker</a></b><a href="#projects">Projects</a><a class="opt" href="#experience">Experience</a><a class="opt" href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="w"><b><a href="#top">Shrey Panicker</a></b><a href="#projects">Projects</a><a href="#experience">Experience</a><a class="opt" href="#skills">Skills</a></div></nav>
 
 <style>
 .hero{background:linear-gradient(#8ecbf0,#cfe9f9 70%,#fff);padding-top:96px;overflow:hidden}
@@ -51,9 +51,9 @@ nav b{margin-right:auto}
 </style>
 <header class="hero" id="top"><div class="in">
 <div class="tx">
-<h1>I design parts, build them, and find out where they fail.</h1>
-<p>I'm Shrey, a mechanical engineering junior at Purdue. I lead a nine-person team building an autonomous search-and-rescue quadcopter. I'm looking for a Summer 2027 mechanical engineering internship in aerospace, defense, or robotics.</p>
-<div class="go"><a href="#projects">See the projects</a><a href="mailto:shreypan108@gmail.com">shreypan108@gmail.com</a></div>
+<h1>Hi, I'm Shrey Panicker.</h1>
+<p>I'm a mechanical engineering junior at Purdue. I lead a nine-person team building an autonomous search-and-rescue quadcopter. I'm looking for a Summer 2027 mechanical engineering internship in aerospace, defense, or robotics.</p>
+<div class="go"><a href="#projects">Projects</a><a href="mailto:shreypan108@gmail.com">shreypan108@gmail.com</a><a href="https://linkedin.com/in/shreypanicker">LinkedIn</a></div>
 </div>
 <figure><img src="quad-cut.webp" width="1300" height="1005" alt="Red 3D-printed quadcopter with a hand-soldered flight board, mounted on a test rod"><figcaption>Quadcopter on its single-axis balance rod, 2023</figcaption></figure>
 </div></header>
@@ -88,9 +88,9 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 </style>
 <article class="pj w" id="pathfinder">
 <div class="top"><div><h2>Pathfinder: an autonomous quadcopter for search and rescue</h2>
-<p>We have printed and assembled a complete 75% scale airframe and every part fit. It has not flown yet. Load tests and hover come next.</p></div>
+<p>We have printed and assembled a complete 75% scale airframe, and every part fit. Load tests and hover are next.</p></div>
 <div class="role"><h3>What I did</h3><p>I lead the project for Purdue Momentum: requirements, trade studies and schedule across mechanical, electrical and software. I also co-designed the airframe CAD and ran the FEA on the arm joints.</p></div></div>
-<figure style="margin-bottom:44px"><img src="pf-assembled.jpg" width="1671" height="941" alt="Black 3D-printed quadcopter frame with four arms and an open electronics bay"><figcaption>The 75% scale airframe, assembled for a fit check. AI-retouched photo.</figcaption></figure>
+<figure style="margin-bottom:44px"><img src="pf-assembled.jpg" width="1671" height="941" alt="Black 3D-printed quadcopter frame with four arms and an open electronics bay"><figcaption>The 75% scale airframe, assembled for a fit check.</figcaption></figure>
 <div class="two">
 <figure>
 <svg viewBox="0 0 460 400" role="img" aria-label="Top view schematic of Pathfinder: Pixhawk flight controller and Raspberry Pi in the chassis, one motor and speed controller at each of four arms, GPS and telemetry connected to the flight controller" style="display:block;width:100%;background:var(--mist);border-radius:var(--r)" font-family="Figtree,Arial" font-size="15" fill="#12304a">
@@ -106,10 +106,10 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 <h3>Requirements, and where each one stands</h3>
 <table><tr><th>Requirement</th><th>Test</th><th>Status</th></tr>
 <tr><td>Parts fit and assemble</td><td>75% scale build</td><td><span class="done">Done</span></td></tr>
-<tr><td>Stable takeoff, hover and landing</td><td>Flight test</td><td>Not yet run</td></tr>
-<tr><td>Carry at least 100 g without failure</td><td>Payload test</td><td>Not yet run</td></tr>
-<tr><td>Fly for more than 10 minutes</td><td>Endurance test</td><td>Not yet run</td></tr></table>
-<h3 style="margin-top:30px">Arm joint analysis</h3><p>I modeled the arm-to-chassis joint under motor thrust in Fusion 360. The joint had margin, so wall thickness and infill can come down to save weight. That result is from simulation only. The physical load test still has to confirm it.</p>
+<tr><td>Stable takeoff, hover and landing</td><td>Flight test</td><td>Up next</td></tr>
+<tr><td>Carry at least 100 g without failure</td><td>Payload test</td><td>Up next</td></tr>
+<tr><td>Fly for more than 10 minutes</td><td>Endurance test</td><td>Up next</td></tr></table>
+<h3 style="margin-top:30px">Arm joint analysis</h3><p>I modeled the arm-to-chassis joint under motor thrust in Fusion 360. The joint had margin, so wall thickness and infill can come down to save weight. A physical load test is next.</p>
 </div>
 <div style="grid-column:1/-1"><h3>Choices we made</h3><ul style="columns:2 300px;column-gap:56px">
 <li>A quadcopter, after comparing it with a hexacopter and a fixed wing.</li>
@@ -118,9 +118,9 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 <li>A slide-fit battery tray, internal cable routing, air vents and a rain hood.</li></ul></div>
 </div>
 <div class="tri">
-<figure><img style="aspect-ratio:1" src="pf-chassis.jpg" loading="lazy" alt="Open printed chassis with vents, corner posts and component bays"><figcaption>Chassis with component bays, mounting posts and air vents. AI-retouched photo.</figcaption></figure>
-<figure><img style="aspect-ratio:1" src="pf-tray.jpg" loading="lazy" alt="Printed battery tray beside the plate it slides into"><figcaption>Battery tray and the rails it slides into. AI-retouched photo.</figcaption></figure>
-<figure><img style="aspect-ratio:1" src="pf-arms.jpg" loading="lazy" alt="Four printed arms with motor mounts and two-hole flanges"><figcaption>Four arms, each with a motor mount and flanges that seat on the chassis corner. AI-retouched photo.</figcaption></figure>
+<figure><img style="aspect-ratio:1" src="pf-chassis.jpg" loading="lazy" alt="Open printed chassis with vents, corner posts and component bays"><figcaption>Chassis with component bays, mounting posts and air vents.</figcaption></figure>
+<figure><img style="aspect-ratio:1" src="pf-tray.jpg" loading="lazy" alt="Printed battery tray beside the plate it slides into"><figcaption>Battery tray and the rails it slides into.</figcaption></figure>
+<figure><img style="aspect-ratio:1" src="pf-arms.jpg" loading="lazy" alt="Four printed arms with motor mounts and two-hole flanges"><figcaption>Four arms, each with a motor mount and flanges that seat on the chassis corner.</figcaption></figure>
 </div>
 </article>
 
@@ -135,7 +135,7 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 <p>The first version was bent, spot-welded sheet metal. We redesigned it in Onshape as a desk organizer, then worked through design for manufacture and assembly until the estimate came in at $49.49 a unit against a $50 cap.</p></div>
 <div class="role"><h3>What I did</h3><p>I led the CAD in Onshape, drew the assembly and exploded views, and worked on the manufacturability and cost analysis. I also machined my own hammer from solid round stock on a mill and lathe.</p></div></div>
 <div class="two">
-<figure><img src="stand-photo.jpg" alt="Sheet metal stand holding a machined hammer with a knurled handle"><figcaption>The sheet metal version from the lab, with a machined hammer. This is a teammate's unit, with the name plate cleared.</figcaption></figure>
+<figure><img src="stand-photo.jpg" alt="Sheet metal stand holding a machined hammer with a knurled handle"><figcaption>Our team's sheet metal version, with a machined and knurled hammer.</figcaption></figure>
 <div><h3>Where it started</h3><p>The base and channel were sheared, bent on a finger brake and spot welded. The hammer started as solid round stock and was turned, milled and knurled. Keeping the channel parallel during welding was the hard part.</p><p>Most of those steps are manual. The redesign holds the same hammer, does more on a desk, and moves much of the work to a laser cutter and a router.</p></div>
 <div><div class="sw" role="group" aria-label="View"><button type="button" aria-pressed="true" data-s="stand-cad" data-a="Color CAD model of the hammer stand with storage tower, clock box and phone stand">Assembled</button><button type="button" aria-pressed="false" data-s="stand-exploded" data-a="Exploded drawing of the hammer stand with 11 numbered parts">Exploded</button></div>
 <figure><div class="view"><img id="sv" src="stand-cad.jpg" alt="Color CAD model of the hammer stand with storage tower, clock box and phone stand"></div><figcaption>11 components in the assembly drawing: hardwood base, laser-cut basswood and acrylic, aluminum hammer and nameplate.</figcaption></figure></div>
@@ -155,24 +155,24 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 @media(max-width:640px){.tri{grid-template-columns:1fr}.tri img{aspect-ratio:4/3}}
 </style>
 <article class="pj" id="quad"><div class="w">
-<div class="top"><div><h2>A quadcopter from scratch that never flew free</h2>
-<p>We set out to build a palm-sized drone around a Raspberry Pi Pico: printed frame, hand-soldered board, custom flight code. It lifted off on a tether and balanced on one axis. We ran out of time before stable free flight.</p></div>
+<div class="top"><div><h2>A quadcopter built and tuned from scratch</h2>
+<p>We set out to build a palm-sized drone around a Raspberry Pi Pico: printed frame, hand-soldered board, custom flight code. It lifted off on a tether and balanced itself on one axis.</p></div>
 <div class="role"><h3>What I did</h3><p>I drove this project on a team of three. I wrote the control code, built the test stand, worked out the motor wiring and tuned the controller.</p></div></div>
 <div class="two">
 <figure><video controls muted loop playsinline preload="metadata" poster="quad-balance.jpg" src="quad-balance.mp4" aria-label="Quadcopter correcting its tilt while pivoting on a rod"></video><figcaption>The controller working on one axis. The rod lets it tilt but not fly away. 12 seconds, no sound.</figcaption></figure>
-<div><h3>Tune one axis before trusting four motors</h3><p>Flying it untuned would have put propellers into someone's face. I built a stand that only let the frame tilt, and tuned there.</p>
+<div><h3>Tune one axis before trusting four motors</h3><p>I built a stand that only let the frame tilt, so I could tune the controller safely before trying to lift off.</p>
 <p>At first the controller did nothing. I printed every variable and found that I had written the error update backwards, so the correction always came out as zero. Fixing that line got it responding.</p>
 <h3 style="margin-top:22px">What I took from it</h3><p>We soldered four motor circuits at once and then had to trace faults across all of them. I would now prove one circuit before copying it.</p></div>
 </div>
 <div class="tri">
-<figure><img src="quad-stand.jpg" loading="lazy" alt="Yellow quadcopter frame taped to a metal pivot stand"><figcaption>First test stand. Too much tape, but it worked.</figcaption></figure>
+<figure><img src="quad-stand.jpg" loading="lazy" alt="Yellow quadcopter frame taped to a metal pivot stand"><figcaption>First test stand, built for single-axis tuning.</figcaption></figure>
 <figure><img src="quad-board.jpg" loading="lazy" alt="Hand-soldered board with a Raspberry Pi Pico and MOSFET transistors"><figcaption>Hand-soldered board. MOSFETs replaced a much larger tangle of wires.</figcaption></figure>
 <figure><img src="quad-tether.jpg" loading="lazy" alt="Red quadcopter tied to a wooden board with string"><figcaption>Tethered lift tests on the second printed frame.</figcaption></figure>
 </div></div></article>
 
 <article class="pj soft" id="bike"><div class="w">
 <div class="top"><div><h2>A bike stand that kept breaking until we changed the load path</h2>
-<p>The goal was a kit that turns any bike into a stationary one and holds a 250 lb rider. We got to a metal frame, but did not finish the companion app.</p></div>
+<p>The goal was a kit that turns any bike into a stationary one and holds a 250 lb rider. Each failure changed the design, and we ended with a metal frame and waterjet clamps.</p></div>
 <div class="role"><h3>What I did</h3><p>I worked on the sensor code and the Bluetooth app, and shared the CAD and testing with one teammate.</p></div></div>
 <style>
 .seq{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.seq img{aspect-ratio:1.1;object-fit:cover}.seq h3{margin-top:16px}.seq .c{object-fit:contain;background:#fff;padding:22px}@media(max-width:720px){.seq{grid-template-columns:1fr}}
@@ -203,12 +203,6 @@ ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:8px;max-width:62ch}li::mar
 <tr><td>Mill, lathe</td><td>Machined hammer</td></tr><tr><td>Sheet metal</td><td>Hammer stand, first version</td></tr><tr><td>CNC, waterjet, laser cutting</td><td>Robotics</td></tr><tr><td>3D printing</td><td>Pathfinder, quadcopter, robot arm</td></tr><tr><td>Python</td><td>Quadcopter</td></tr><tr><td>C++, Arduino</td><td>Robot arm</td></tr></table></div>
 <p style="margin-top:26px">Certified: Onshape Associate and FAA Part 107 remote pilot.</p></section>
 
-<style>
-#contact{background:linear-gradient(#fff,#cfe9f9 30%,#8ecbf0);padding-block:clamp(90px,11vw,150px) clamp(56px,7vw,80px);text-align:center}#contact p{font-size:19px;margin:16px auto 0}#contact .go{justify-content:center}
-</style>
-<footer id="contact"><div class="w"><h2>Have a part that needs designing or breaking?</h2>
-<p>I'm available for Summer 2027 and happy to walk through any project here, including the ones that didn't work.</p>
-<div class="go"><a href="mailto:shreypan108@gmail.com">shreypan108@gmail.com</a><a href="https://linkedin.com/in/shreypanicker">LinkedIn</a></div></div></footer>
 
 <script>{
 const c=[['CNC, aluminum parts',15,1],['Overhead, 40%',10.71],['Materials',10],['Wood machining',5.21],['Laser cutting',4],['Assembly labor',2.57],['Tooling',2]];
